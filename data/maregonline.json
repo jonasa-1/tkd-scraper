@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T14:37:46.454497+00:00",
-  "count": 9,
+  "updated_at": "2026-12-03T19:05:27.757217+00:00",
+  "count": 10,
   "events": [
     {
       "name": "THE 4th LMC CHAMPIONSHIPS",
@@ -16,6 +16,15 @@
       "url": "https://www.ma-regonline.com/tournaments/1466/WHISTON-121",
       "date": "2027-01-24",
       "deadline": "2027-01-15",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "WLM OPEN CHAMPIONSHIPS 2027",
+      "url": "https://www.ma-regonline.com/tournaments/1626/WLM-OPEN-CHAMPIONSHIPS-2027",
+      "date": "2027-02-13",
+      "deadline": "2027-02-05",
       "location": "",
       "country": "",
       "source": "MA-RegOnline"
