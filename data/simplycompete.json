@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-03T19:05:25.488988+00:00",
+  "updated_at": "2026-12-04T14:05:26.327832+00:00",
   "count": 10,
   "events": [
-    {
-      "name": "(Kyorugi) WT President's Cup - Africa 2026",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1a6ea-aafd-96a7-bed1-023d1c5009dd/1",
-      "date": "12/04/2026",
-      "deadline": null,
-      "location": "Brazzaville, Congo",
-      "country": "Congo",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
-    {
-      "name": "(DEC) WT Standing International Referee Selection & Training Camp 2026 (Invitation Based)",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1b683-2919-e64e-b354-023d1c5009dd/1",
-      "date": "11/30/2026",
-      "deadline": null,
-      "location": "Astana, Kazakhstan",
-      "country": "Kazakhstan",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
     {
       "name": "2026 Africa Solidarity Center Open",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1a6e2-86c3-4665-b40b-023d1c5009dd/1",
@@ -90,6 +72,24 @@
       "deadline": null,
       "location": "Aigle, Switzerland",
       "country": "Switzerland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "14th Fujairah Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ef9c-8af5-b132-8398-02fffc8655e3/1",
+      "date": "01/24/2027",
+      "deadline": null,
+      "location": "Fujairah, United Arab Emirates",
+      "country": "United Arab Emirates",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "7th Arab Cup Taekwondo Championships 2027 (For Arab Countries ONLY)",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ef9f-48d0-5fc4-8398-02fffc8655e3/1",
+      "date": "12/30/2026",
+      "deadline": null,
+      "location": "Fujairah, United Arab Emirates",
+      "country": "United Arab Emirates",
       "source": "World Taekwondo (SimplyCompete)"
     }
   ]
