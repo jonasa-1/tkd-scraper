@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-06T23:39:26.665484+00:00",
-  "count": 9,
+  "updated_at": "2026-12-07T17:36:37.741441+00:00",
+  "count": 8,
   "events": [
-    {
-      "name": "ISF U18 Gymnasiade 2026",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1df5f-e791-b92d-ada1-02fffcca9087/1",
-      "date": "12/05/2026",
-      "deadline": null,
-      "location": "Rio de Janeiro, Brazil",
-      "country": "Rio de Janeiro, Brazil",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
-    {
-      "name": "European Taekwondo Grand Prix Final 2026 (E10)",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f110a8-4f67-aaae-a059-063ab986362d/1",
-      "date": "12/05/2026",
-      "deadline": null,
-      "location": "Sarajevo, Bosnia and Herzegovina",
-      "country": "Bosnia and Herzegovina",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
     {
       "name": "Wuxi 2026 World Taekwondo Grand Slam Challenge",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1d148-7b49-a3b4-9a29-023d1c5009dd/1",
@@ -77,10 +59,19 @@
     {
       "name": "7th Arab Cup Taekwondo Championships 2027 (For Arab Countries ONLY)",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ef9f-48d0-5fc4-8398-02fffc8655e3/1",
-      "date": "12/30/2026",
+      "date": "01/30/2027",
       "deadline": null,
       "location": "Fujairah, United Arab Emirates",
       "country": "United Arab Emirates",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Balkan International Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f220-88a0-070c-bd6e-02fffc8655e3/1",
+      "date": "01/31/2027",
+      "deadline": null,
+      "location": "Bucharest, Romania",
+      "country": "Romania",
       "source": "World Taekwondo (SimplyCompete)"
     }
   ]
