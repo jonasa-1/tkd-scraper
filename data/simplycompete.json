@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T19:28:55.342624+00:00",
-  "count": 8,
+  "updated_at": "2026-12-10T21:26:47.893911+00:00",
+  "count": 12,
   "events": [
     {
       "name": "Wuxi 2026 World Taekwondo Grand Slam Challenge",
@@ -48,6 +48,33 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
+      "name": "(Onsite) IR Seminar_(142nd Kyorugi, Moscow, Russia) Invitation Based",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f49e-b3cc-a83e-85d2-02ffc65759a1/1",
+      "date": "01/12/2027",
+      "deadline": null,
+      "location": "Moscow Region, Russian Federation",
+      "country": "Russian Federation",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "TD Certification Course 2027 Moscow (Invitation Based)",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f4a1-06ff-1c48-85d2-02ffc65759a1/1",
+      "date": "01/16/2027",
+      "deadline": null,
+      "location": "Moscow Region, Russian Federation",
+      "country": "Russian Federation",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "TD Refresher Course 2027 Moscow",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f4a1-b8a6-1488-85d2-02ffc65759a1/1",
+      "date": "01/16/2027",
+      "deadline": null,
+      "location": "Moscow Region, Russian Federation",
+      "country": "Russian Federation",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
       "name": "14th Fujairah Open 2027",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ef9c-8af5-b132-8398-02fffc8655e3/1",
       "date": "01/24/2027",
@@ -72,6 +99,15 @@
       "deadline": null,
       "location": "Bucharest, Romania",
       "country": "Romania",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Poissy International Taekwondo Open 2027 E2",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f407-c880-0f8e-85d2-02ffc65759a1/1",
+      "date": "02/06/2027",
+      "deadline": null,
+      "location": "Poissy, France",
+      "country": "France",
       "source": "World Taekwondo (SimplyCompete)"
     }
   ]
