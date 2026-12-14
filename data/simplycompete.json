@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T20:25:55.598633+00:00",
-  "count": 13,
+  "updated_at": "2026-12-14T23:34:29.162796+00:00",
+  "count": 109,
   "events": [
     {
       "name": "Wuxi 2026 World Taekwondo World Cup Team Championships Final",
@@ -102,6 +102,51 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
+      "name": "Pune 2027 World Taekwondo Grand Prix Challenge",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7ae-4cc5-39d5-85d2-02ffc65759a1/1",
+      "date": "02/12/2027",
+      "deadline": null,
+      "location": "Pune, India",
+      "country": "Pune, India",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Austrian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-d3b0-e9be-85d2-02ffc65759a1/1",
+      "date": "02/20/2027",
+      "deadline": null,
+      "location": "Vienna, Austria",
+      "country": "Vienna, Austria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Italy Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-9c24-54c8-85d2-02ffc65759a1/1",
+      "date": "02/19/2027",
+      "deadline": null,
+      "location": "Busto Arsizio, Italy",
+      "country": "Busto Arsizio, Italy",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Galeb Belgrade Trophy-Serbia Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-d70f-2f18-85d2-02ffc65759a1/1",
+      "date": "02/27/2027",
+      "deadline": null,
+      "location": "Belgrade, Serbia",
+      "country": "Belgrade, Serbia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Virtus Asia/Oceania Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-cdb4-b46a-85d2-02ffc65759a1/1",
+      "date": "02/24/2027",
+      "deadline": null,
+      "location": "Bangkok, Thailand",
+      "country": "Bangkok, Thailand",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
       "name": "(Poomsae) 2027 Canada Open",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f621-18c8-7591-85d2-02ffc65759a1/1",
       "date": "03/05/2027",
@@ -117,6 +162,825 @@
       "deadline": null,
       "location": "Vancouver, Canada",
       "country": "Canada",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Bulgaria Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-da6a-6832-85d2-02ffc65759a1/1",
+      "date": "03/05/2027",
+      "deadline": null,
+      "location": "Sofia, Bulgaria",
+      "country": "Sofia, Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Dutch Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-dea1-f78c-85d2-02ffc65759a1/1",
+      "date": "03/13/2027",
+      "deadline": null,
+      "location": "Eindhoven, Netherlands",
+      "country": "Eindhoven, Netherlands",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 U.S Open Championship",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-e2fe-4cf7-85d2-02ffc65759a1/1",
+      "date": "03/18/2027",
+      "deadline": null,
+      "location": "Las Vegas, United States",
+      "country": "Las Vegas, United States",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Belgian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-e786-4641-85d2-02ffc65759a1/1",
+      "date": "03/20/2027",
+      "deadline": null,
+      "location": "Lommel, Belgium",
+      "country": "Lommel, Belgium",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "14th Turkish Open Para Taekwondo",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-d102-8004-85d2-02ffc65759a1/1",
+      "date": "03/24/2027",
+      "deadline": null,
+      "location": "Antalya, Türkiye",
+      "country": "Antalya, Türkiye",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "14th Turkiye Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-ebe1-150b-85d2-02ffc65759a1/1",
+      "date": "03/23/2027",
+      "deadline": null,
+      "location": "Antalya, Türkiye",
+      "country": "Antalya, Türkiye",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 African Cadet & Junior Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-efb1-080f-85d2-02ffc65759a1/1",
+      "date": "03/29/2027",
+      "deadline": null,
+      "location": "Nairobi, Kenya",
+      "country": "Nairobi, Kenya",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "African Club Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-f3a4-8989-85d2-02ffc65759a1/1",
+      "date": "04/02/2027",
+      "deadline": null,
+      "location": "Nairobi, Kenya",
+      "country": "Nairobi, Kenya",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "International Spanish Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-f6ba-0713-85d2-02ffc65759a1/1",
+      "date": "04/02/2027",
+      "deadline": null,
+      "location": "La Nucia, Spain",
+      "country": "La Nucia, Spain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Chile Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-fa98-ef1d-85d2-02ffc65759a1/1",
+      "date": "04/09/2027",
+      "deadline": null,
+      "location": "Santiago, Chile",
+      "country": "Santiago, Chile",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Skopje Open Ramus 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-fe01-4797-85d2-02ffc65759a1/1",
+      "date": "04/10/2027",
+      "deadline": null,
+      "location": "Skopje, North Macedonia",
+      "country": "Skopje, North Macedonia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Slovenia Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-16e4-4751-85d2-02ffc65759a1/1",
+      "date": "04/17/2027",
+      "deadline": null,
+      "location": "Ljubljana, Slovenia",
+      "country": "Ljubljana, Slovenia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Heraklion 2027 World Taekwondo Cadet Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-1be0-110b-85d2-02ffc65759a1/1",
+      "date": "04/21/2027",
+      "deadline": null,
+      "location": "Heraklion, Greece",
+      "country": "Heraklion, Greece",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "British International Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-2127-62e1-85d2-02ffc65759a1/1",
+      "date": "04/23/2027",
+      "deadline": null,
+      "location": "Manchester, Great Britain",
+      "country": "Manchester, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para) British International Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-d39a-b73e-85d2-02ffc65759a1/1",
+      "date": "04/25/2027",
+      "deadline": null,
+      "location": "Manchester, Great Britain",
+      "country": "Manchester, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "London Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-2589-0f7b-85d2-02ffc65759a1/1",
+      "date": "05/01/2027",
+      "deadline": null,
+      "location": "London, Great Britain",
+      "country": "London, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "London Open Para Poomsae",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-d6da-2af8-85d2-02ffc65759a1/1",
+      "date": "05/01/2027",
+      "deadline": null,
+      "location": "London, Great Britain",
+      "country": "London, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Europe",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-299c-4df5-85d2-02ffc65759a1/1",
+      "date": "05/02/2027",
+      "deadline": null,
+      "location": "London, Great Britain",
+      "country": "London, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Europe Para Poomsae 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-d9db-0f14-85d2-02ffc65759a1/1",
+      "date": "05/02/2027",
+      "deadline": null,
+      "location": "London, Great Britain",
+      "country": "London, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Europe",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-2dd8-e577-85d2-02ffc65759a1/1",
+      "date": "05/13/2027",
+      "deadline": null,
+      "location": "City TBD, Bulgaria",
+      "country": "City TBD, Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Nepal Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-314d-24d1-85d2-02ffc65759a1/1",
+      "date": "05/15/2027",
+      "deadline": null,
+      "location": "Kathmandu, Nepal",
+      "country": "Kathmandu, Nepal",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Austrian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-34ec-b9eb-85d2-02ffc65759a1/1",
+      "date": "05/15/2027",
+      "deadline": null,
+      "location": "Innsbruck, Austria",
+      "country": "Innsbruck, Austria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Europe Para Taekwondo",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-dcbf-1c5e-85d2-02ffc65759a1/1",
+      "date": "05/16/2027",
+      "deadline": null,
+      "location": "City TBC, Bulgaria",
+      "country": "City TBC, Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Nepal Open 2027 (Mt. Everest)",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-393a-de85-85d2-02ffc65759a1/1",
+      "date": "05/16/2027",
+      "deadline": null,
+      "location": "Kathmandu, Nepal",
+      "country": "Kathmandu, Nepal",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Pan American Cadet & Junior Taekwondo Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-47cc-e183-85d2-02ffc65759a1/1",
+      "date": "05/19/2027",
+      "deadline": null,
+      "location": "Rio De Janeiro, Brazil",
+      "country": "Rio De Janeiro, Brazil",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Rio Open Para Poomsae",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-e0c0-7f88-85d2-02ffc65759a1/1",
+      "date": "05/21/2027",
+      "deadline": null,
+      "location": "Rio de Janeiro, Brazil",
+      "country": "Rio de Janeiro, Brazil",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Rio Open Para Taekwondo",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-ea74-c842-85d2-02ffc65759a1/1",
+      "date": "05/22/2027",
+      "deadline": null,
+      "location": "Rio de Janeiro, Brazil",
+      "country": "Rio de Janeiro, Brazil",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Samarkand 2027 World Taekwondo Grand Prix Challenge",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-82d9-b89e-85d2-02ffc65759a1/1",
+      "date": "05/21/2027",
+      "deadline": null,
+      "location": "Samarkand, Uzbekistan",
+      "country": "Samarkand, Uzbekistan",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Rio Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-4b76-88bd-85d2-02ffc65759a1/1",
+      "date": "05/21/2027",
+      "deadline": null,
+      "location": "Rio de Janeiro, Brazil",
+      "country": "Rio de Janeiro, Brazil",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Roma 2027 World Para Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-eda8-7c2c-85d2-02ffc65759a1/1",
+      "date": "06/03/2027",
+      "deadline": null,
+      "location": "Rome, Italy",
+      "country": "Rome, Italy",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Roma 2027 World Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-4f1f-6ba7-85d2-02ffc65759a1/1",
+      "date": "06/03/2027",
+      "deadline": null,
+      "location": "Rome, Italy",
+      "country": "Rome, Italy",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Lux Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-52b8-7111-85d2-02ffc65759a1/1",
+      "date": "06/05/2027",
+      "deadline": null,
+      "location": "Luxembourg, Luxembourg",
+      "country": "Luxembourg, Luxembourg",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "European Club Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-56cc-e80b-85d2-02ffc65759a1/1",
+      "date": "06/10/2027",
+      "deadline": null,
+      "location": "City TBD, Croatia",
+      "country": "City TBD, Croatia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Muju Taekwondowon 2027 World Taekwondo Virtual Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-5abb-ae95-85d2-02ffc65759a1/1",
+      "date": "06/11/2027",
+      "deadline": null,
+      "location": "Muju, Republic of Korea",
+      "country": "Muju, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Australian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-5ee7-570f-85d2-02ffc65759a1/1",
+      "date": "06/17/2027",
+      "deadline": null,
+      "location": "Gold Coast, Australia",
+      "country": "Gold Coast, Australia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Oceania",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-64fa-843a-85d2-02ffc65759a1/1",
+      "date": "06/19/2027",
+      "deadline": null,
+      "location": "Gold Coast, Australia",
+      "country": "Gold Coast, Australia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Ulaanbaatar Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-6977-0ad4-85d2-02ffc65759a1/1",
+      "date": "06/19/2027",
+      "deadline": null,
+      "location": "Ulaanbaatar, Mongolia",
+      "country": "Ulaanbaatar, Mongolia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para) Ulanbaator Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-f0ad-cd16-85d2-02ffc65759a1/1",
+      "date": "06/24/2027",
+      "deadline": null,
+      "location": "Ulaanbaatar, Mongolia",
+      "country": "Ulaanbaatar, Mongolia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Astana 2027 World Taekwondo Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-2fa5-7349-85d2-02ffc65759a1/1",
+      "date": "07/07/2027",
+      "deadline": null,
+      "location": "Astana, Kazakhstan",
+      "country": "Astana, Kazakhstan",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Solidarity Center Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-6db5-29df-85d2-02ffc65759a1/1",
+      "date": "07/17/2027",
+      "deadline": null,
+      "location": "Montargis, France",
+      "country": "Montargis, France",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Asian Junior & Cadet Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-7176-50c0-85d2-02ffc65759a1/1",
+      "date": "07/21/2027",
+      "deadline": null,
+      "location": "Chuncheon, Republic of Korea",
+      "country": "Chuncheon, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Portugal Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-77db-e3d4-85d2-02ffc65759a1/1",
+      "date": "07/25/2027",
+      "deadline": null,
+      "location": "Vila Nova de Gaia, Portugal",
+      "country": "Vila Nova de Gaia, Portugal",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Pan American Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-74c2-479a-85d2-02ffc65759a1/1",
+      "date": "07/24/2027",
+      "deadline": null,
+      "location": "Lima, Peru",
+      "country": "Lima, Peru",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Pacific Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-7ae8-fbf0-85d2-02ffc65759a1/1",
+      "date": "07/28/2027",
+      "deadline": null,
+      "location": "Tahiti, French Polynesia",
+      "country": "Tahiti, French Polynesia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para) Chungcheon 2027 World University Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-f368-0b40-85d2-02ffc65759a1/1",
+      "date": "08/02/2027",
+      "deadline": null,
+      "location": "Chungcheong, Republic of Korea",
+      "country": "Chungcheong, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Chuncheon Korea Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-7eb1-eafa-85d2-02ffc65759a1/1",
+      "date": "07/30/2027",
+      "deadline": null,
+      "location": "Chuncheon, Republic of Korea",
+      "country": "Chuncheon, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Chungcheong 2027 FISU World University Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-819f-4714-85d2-02ffc65759a1/1",
+      "date": "08/03/2027",
+      "deadline": null,
+      "location": "Chungju, Republic of Korea",
+      "country": "Chungju, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Chuncheon 2027 World Taekwondo World Cup Team Championships Series",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-8be2-1442-85d2-02ffc65759a1/1",
+      "date": "08/08/2027",
+      "deadline": null,
+      "location": "Chuncheon, Republic of Korea",
+      "country": "Chuncheon, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "European Para Championships (Games) 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-f6cc-ba3a-85d2-02ffc65759a1/1",
+      "date": "08/13/2027",
+      "deadline": null,
+      "location": "Geneva, Switzerland",
+      "country": "Geneva, Switzerland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Muju Taekwondowon 2027 World Taekwondo Grand Prix Challenge",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-8f1d-b77c-85d2-02ffc65759a1/1",
+      "date": "08/14/2027",
+      "deadline": null,
+      "location": "Muju, Republic of Korea",
+      "country": "Muju, Republic of Korea",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "The 3rd CJ Vietnam Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-95be-3086-85d2-02ffc65759a1/1",
+      "date": "08/20/2027",
+      "deadline": null,
+      "location": "Ho Chi Minh, Vietnam",
+      "country": "Ho Chi Minh, Vietnam",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Paris 2027 World Para Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-fa55-e024-85d2-02ffc65759a1/1",
+      "date": "08/26/2027",
+      "deadline": null,
+      "location": "Paris, France",
+      "country": "Paris, France",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Lima 2027 Parapan American Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-0331-2dfe-85d2-02ffc65759a1/1",
+      "date": "08/26/2027",
+      "deadline": null,
+      "location": "Lima, Peru",
+      "country": "Lima, Peru",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Paris 2027 World Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-9d00-8e0b-85d2-02ffc65759a1/1",
+      "date": "08/26/2027",
+      "deadline": null,
+      "location": "Paris, France",
+      "country": "Paris, France",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Riga Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-9feb-a035-85d2-02ffc65759a1/1",
+      "date": "08/28/2027",
+      "deadline": null,
+      "location": "Riga, Latvia",
+      "country": "Riga, Latvia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 African Games",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-99cd-2841-85d2-02ffc65759a1/1",
+      "date": "08/20/2027",
+      "deadline": null,
+      "location": "Cairo, Egypt",
+      "country": "Cairo, Egypt",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Andorra Cup",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-a476-7faf-85d2-02ffc65759a1/1",
+      "date": "09/03/2027",
+      "deadline": null,
+      "location": "Andorra la Vella, Andorra",
+      "country": "Andorra la Vella, Andorra",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Swiss Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-a9f2-00b9-85d2-02ffc65759a1/1",
+      "date": "09/04/2027",
+      "deadline": null,
+      "location": "St. Gallen, Switzerland",
+      "country": "St. Gallen, Switzerland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para) Swiss Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-071a-2828-85d2-02ffc65759a1/1",
+      "date": "09/05/2027",
+      "deadline": null,
+      "location": "St. Gallen, Switzerland",
+      "country": "St. Gallen, Switzerland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Philippine Open Taekwondo Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-af8d-b3f3-85d2-02ffc65759a1/1",
+      "date": "09/09/2027",
+      "deadline": null,
+      "location": "Manila, Philippines",
+      "country": "Manila, Philippines",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Multi European Games 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-b3f3-f36d-85d2-02ffc65759a1/1",
+      "date": "09/09/2027",
+      "deadline": null,
+      "location": "Niš, Serbia",
+      "country": "Niš, Serbia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Polish Open Warsaw Cup 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-b779-bef8-85d2-02ffc65759a1/1",
+      "date": "09/18/2027",
+      "deadline": null,
+      "location": "Warsaw, Poland",
+      "country": "Warsaw, Poland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Mali Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-bb34-2f13-85d2-02ffc65759a1/1",
+      "date": "09/21/2027",
+      "deadline": null,
+      "location": "Bamako, Mali",
+      "country": "Bamako, Mali",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Africa Para Taekwondo",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-0a8f-ee22-85d2-02ffc65759a1/1",
+      "date": "09/24/2027",
+      "deadline": null,
+      "location": "Bamako, Mali",
+      "country": "Bamako, Mali",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "German Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-bf60-4cbd-85d2-02ffc65759a1/1",
+      "date": "09/25/2027",
+      "deadline": null,
+      "location": "Wiesbaden, Germany",
+      "country": "Wiesbaden, Germany",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "WT President's Cup - Africa",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-c6ea-62a1-85d2-02ffc65759a1/1",
+      "date": "09/25/2027",
+      "deadline": null,
+      "location": "Bamako, Mali",
+      "country": "Bamako, Mali",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "31st Zagreb Croatia Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-ca5a-0d1b-85d2-02ffc65759a1/1",
+      "date": "09/25/2027",
+      "deadline": null,
+      "location": "Zagreb, Croatia",
+      "country": "Zagreb, Croatia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para) Russian Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-0daa-9bcc-85d2-02ffc65759a1/1",
+      "date": "09/26/2027",
+      "deadline": null,
+      "location": "Kazan, Russia",
+      "country": "Kazan, Russia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Russian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-c389-0f07-85d2-02ffc65759a1/1",
+      "date": "09/25/2027",
+      "deadline": null,
+      "location": "Kazan, Russia",
+      "country": "Kazan, Russia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Albanian Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-ce40-2115-85d2-02ffc65759a1/1",
+      "date": "10/01/2027",
+      "deadline": null,
+      "location": "Tirana, Albania",
+      "country": "Tirana, Albania",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Montenegro Podgorica Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-d294-602f-85d2-02ffc65759a1/1",
+      "date": "10/09/2027",
+      "deadline": null,
+      "location": "Podgorica, Montenegro",
+      "country": "Podgorica, Montenegro",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "European Junior Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-1a94-d6f9-85d2-02ffc65759a1/1",
+      "date": "10/13/2027",
+      "deadline": null,
+      "location": "TBC",
+      "country": "TBC",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Croatia Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-e0c7-0553-85d2-02ffc65759a1/1",
+      "date": "10/16/2027",
+      "deadline": null,
+      "location": "Zagreb, Croatia",
+      "country": "Zagreb, Croatia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Pan American Taekwondo Club Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-dd15-47c9-85d2-02ffc65759a1/1",
+      "date": "10/15/2027",
+      "deadline": null,
+      "location": "Tegucigalpa, Honduras",
+      "country": "Tegucigalpa, Honduras",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "European Olympic Weight Categories",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-1f50-6363-85d2-02ffc65759a1/1",
+      "date": "10/16/2027",
+      "deadline": null,
+      "location": "TBC",
+      "country": "TBC",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Manchester 2027 World Para Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-10ac-df76-85d2-02ffc65759a1/1",
+      "date": "10/21/2027",
+      "deadline": null,
+      "location": "Manchester, Great Britain",
+      "country": "Manchester, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Manchester 2027 World Taekwondo Grand Prix",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-e4bc-f7cd-85d2-02ffc65759a1/1",
+      "date": "10/21/2027",
+      "deadline": null,
+      "location": "Manchester, Great Britain",
+      "country": "Manchester, Great Britain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Uzbekistan Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-e7d3-acd8-85d2-02ffc65759a1/1",
+      "date": "10/27/2027",
+      "deadline": null,
+      "location": "Namangan, Uzbekistan",
+      "country": "Namangan, Uzbekistan",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Dracula Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-eb4e-7bea-85d2-02ffc65759a1/1",
+      "date": "10/29/2027",
+      "deadline": null,
+      "location": "Bucharest, Romania",
+      "country": "Bucharest, Romania",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Faso Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-eeeb-2ad4-85d2-02ffc65759a1/1",
+      "date": "10/29/2027",
+      "deadline": null,
+      "location": "Ouagadougou, Burkina Faso",
+      "country": "Ouagadougou, Burkina Faso",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Samokov 2027 World Taekwondo Under 21 Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-f2cc-35be-85d2-02ffc65759a1/1",
+      "date": "11/05/2027",
+      "deadline": null,
+      "location": "Samokov, Bulgaria",
+      "country": "Samokov, Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "European Cadet Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-f76a-2818-85d2-02ffc65759a1/1",
+      "date": "11/11/2027",
+      "deadline": null,
+      "location": "Samokov, Bulgaria",
+      "country": "Samokov, Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Greece Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b0-fbd9-1a22-85d2-02ffc65759a1/1",
+      "date": "11/19/2027",
+      "deadline": null,
+      "location": "Athens, Greece",
+      "country": "Athens, Greece",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Finnish Open 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-0114-abfc-85d2-02ffc65759a1/1",
+      "date": "11/27/2027",
+      "deadline": null,
+      "location": "Tampere, Finland",
+      "country": "Tampere, Finland",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Bosnia and Herzegovina Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-056c-9496-85d2-02ffc65759a1/1",
+      "date": "11/27/2027",
+      "deadline": null,
+      "location": "Sarajevo, Bosnia & Herzegovina",
+      "country": "Sarajevo, Bosnia & Herzegovina",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 African Open Series",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-22e0-410d-85d2-02ffc65759a1/1",
+      "date": "11/27/2027",
+      "deadline": null,
+      "location": "TBC",
+      "country": "TBC",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Tai'an 2027 World Para Taekwondo Grand Prix Final",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b2-1566-6f10-85d2-02ffc65759a1/1",
+      "date": "12/03/2027",
+      "deadline": null,
+      "location": "Tai’an, China",
+      "country": "Tai’an, China",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Tai'an 2027 World Taekwondo Grand Prix Final",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-09f3-ca91-85d2-02ffc65759a1/1",
+      "date": "12/03/2027",
+      "deadline": null,
+      "location": "Tai'An, China",
+      "country": "Tai'An, China",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Wuxi 2027 World Taekwondo Grand Slam Challenge",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-0d9e-352b-85d2-02ffc65759a1/1",
+      "date": "12/09/2027",
+      "deadline": null,
+      "location": "Wuxi, China",
+      "country": "Wuxi, China",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Wuxi 2027 World Taekwondo Grand Slam Champions Series",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-11e2-e3e5-85d2-02ffc65759a1/1",
+      "date": "12/12/2027",
+      "deadline": null,
+      "location": "Wuxi, China",
+      "country": "Wuxi, China",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Wuxi 2027 World Taekwondo World Cup Team Championships Final",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-166e-fadf-85d2-02ffc65759a1/1",
+      "date": "12/15/2027",
+      "deadline": null,
+      "location": "Wuxi, China",
+      "country": "Wuxi, China",
       "source": "World Taekwondo (SimplyCompete)"
     }
   ]
