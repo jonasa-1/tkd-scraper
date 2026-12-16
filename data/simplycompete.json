@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T01:37:59.129156+00:00",
-  "count": 111,
+  "updated_at": "2026-12-16T16:21:04.520949+00:00",
+  "count": 112,
   "events": [
     {
       "name": "2026 European Under 21 Taekwondo Championships",
@@ -90,6 +90,15 @@
       "deadline": null,
       "location": "Poissy, France",
       "country": "France",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "Tirana European Grand Prix Qualification E6",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f936-5347-f1e8-90ad-06ffe8b2980d/1",
+      "date": "02/12/2027",
+      "deadline": null,
+      "location": "Tirana, Albania",
+      "country": "Albania",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
@@ -183,7 +192,7 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
-      "name": "(Para Poomsae) 2027 U.S. Open",
+      "name": "(Para Poomsae) 2027 U.S. Open Championships",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f8a9-031a-b801-85d2-02ffc65759a1/1",
       "date": "03/18/2027",
       "deadline": null,
