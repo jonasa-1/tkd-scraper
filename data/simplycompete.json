@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-14T23:34:29.162796+00:00",
-  "count": 109,
+  "updated_at": "2026-12-16T01:37:59.129156+00:00",
+  "count": 111,
   "events": [
-    {
-      "name": "Wuxi 2026 World Taekwondo World Cup Team Championships Final",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1d5ed-1374-9a44-9a29-023d1c5009dd/1",
-      "date": "12/15/2026",
-      "deadline": null,
-      "location": "Wuxi, People's Republic Of China",
-      "country": "People's Republic Of China",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
     {
       "name": "2026 European Under 21 Taekwondo Championships",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ce2f-596d-f88f-9a29-023d1c5009dd/1",
@@ -183,12 +174,30 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
-      "name": "2027 U.S Open Championship",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-e2fe-4cf7-85d2-02ffc65759a1/1",
+      "name": "(Poomsae) 2027 U.S. Open Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f8a8-ea18-6fa3-85d2-02ffc65759a1/1",
       "date": "03/18/2027",
       "deadline": null,
-      "location": "Las Vegas, United States",
-      "country": "Las Vegas, United States",
+      "location": "Las Vegas, United States of America",
+      "country": "United States of America",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para Poomsae) 2027 U.S. Open",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f8a9-031a-b801-85d2-02ffc65759a1/1",
+      "date": "03/18/2027",
+      "deadline": null,
+      "location": "Las Vegas, United States of America",
+      "country": "United States of America",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Para Kyorugi) 2027 U.S. Open Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f8a8-f815-36da-85d2-02ffc65759a1/1",
+      "date": "03/19/2027",
+      "deadline": null,
+      "location": "Las Vegas, United States of America",
+      "country": "United States of America",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
@@ -198,6 +207,15 @@
       "deadline": null,
       "location": "Lommel, Belgium",
       "country": "Lommel, Belgium",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Kyorugi) 2027 U.S. Open Championships",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f8a8-acc7-df6d-85d2-02ffc65759a1/1",
+      "date": "03/19/2027",
+      "deadline": null,
+      "location": "Las Vegas, United States of America",
+      "country": "United States of America",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
