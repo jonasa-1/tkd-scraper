@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T11:57:39.278200+00:00",
-  "count": 112,
+  "updated_at": "2026-12-17T21:32:44.351163+00:00",
+  "count": 117,
   "events": [
     {
       "name": "2026 European Under 21 Taekwondo Championships",
@@ -93,7 +93,7 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
-      "name": "Tirana European Grand Prix Qualification E6",
+      "name": "Tirana ETU Grand Prix Open Qualification E6",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f936-5347-f1e8-90ad-06ffe8b2980d/1",
       "date": "02/12/2027",
       "deadline": null,
@@ -228,6 +228,15 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
+      "name": "14th Ramus Sofia Open 2027 E3",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1fa2b-fd1f-4a89-90ad-06ffe8b2980d/1",
+      "date": "03/20/2027",
+      "deadline": null,
+      "location": "Sofia, Bulgaria",
+      "country": "Bulgaria",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
       "name": "14th Turkish Open Para Taekwondo",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-d102-8004-85d2-02ffc65759a1/1",
       "date": "03/24/2027",
@@ -270,6 +279,15 @@
       "deadline": null,
       "location": "La Nucia, Spain",
       "country": "La Nucia, Spain",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "21st Hereya Open E3",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1fa2d-c550-1c69-90ad-06ffe8b2980d/1",
+      "date": "04/03/2027",
+      "deadline": null,
+      "location": "Slivnitsa, Bulgaria",
+      "country": "Bulgaria",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
@@ -453,6 +471,15 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
+      "name": "Zapresic ETU Grand Prix Open Qualification E6",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1fa22-a7cf-799f-90ad-06ffe8b2980d/1",
+      "date": "05/29/2027",
+      "deadline": null,
+      "location": "Zagreb, Croatia",
+      "country": "Croatia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
       "name": "Roma 2027 World Para Taekwondo Grand Prix",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-eda8-7c2c-85d2-02ffc65759a1/1",
       "date": "06/03/2027",
@@ -531,6 +558,15 @@
       "deadline": null,
       "location": "Ulaanbaatar, Mongolia",
       "country": "Ulaanbaatar, Mongolia",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Top Tirana Trophy E3",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1fa2e-1f9f-ecfa-90ad-06ffe8b2980d/1",
+      "date": "07/09/2027",
+      "deadline": null,
+      "location": "Tirana, Albania",
+      "country": "Albania",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
@@ -774,6 +810,15 @@
       "deadline": null,
       "location": "Wiesbaden, Germany",
       "country": "Wiesbaden, Germany",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "2027 Dupnitsa Open E2",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1fa2e-72c4-6885-90ad-06ffe8b2980d/1",
+      "date": "09/25/2027",
+      "deadline": null,
+      "location": "Dupnitsa, Bulgaria",
+      "country": "Bulgaria",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
