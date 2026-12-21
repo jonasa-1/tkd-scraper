@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T20:49:59.696095+00:00",
-  "count": 10,
+  "updated_at": "2026-12-21T13:36:55.636013+00:00",
+  "count": 11,
   "events": [
     {
       "name": "WHISTON 121",
@@ -70,6 +70,15 @@
       "url": "https://www.ma-regonline.com/tournaments/1533/WHISTON-TKD-OPEN-NATIONALS-PREP-EVENT",
       "date": "2027-09-05",
       "deadline": "2027-08-20",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "ULTIMATE 1-2-1 MATCH / POOMSAE DAY",
+      "url": "https://www.ma-regonline.com/tournaments/1410/ULTIMATE-1-2-1-MATCH---POOMSAE-DAY",
+      "date": "2027-09-12",
+      "deadline": "2027-09-03",
       "location": "",
       "country": "",
       "source": "MA-RegOnline"
