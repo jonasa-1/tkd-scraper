@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T22:31:43.774626+00:00",
-  "count": 115,
+  "updated_at": "2026-12-23T12:45:05.566631+00:00",
+  "count": 116,
   "events": [
     {
       "name": "(Onsite) IR Seminar_(142nd Kyorugi, Moscow, Russia) Invitation Based",
@@ -85,11 +85,11 @@
     },
     {
       "name": "Pune 2027 World Taekwondo Grand Prix Challenge",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7ae-4cc5-39d5-85d2-02ffc65759a1/1",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1feb5-1304-e6d0-aacd-02ffdf5500ad/1",
       "date": "02/12/2027",
       "deadline": null,
       "location": "Pune, India",
-      "country": "Pune, India",
+      "country": "India",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
@@ -120,15 +120,6 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
-      "name": "2027 Virtus Asia/Oceania Games",
-      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7b1-cdb4-b46a-85d2-02ffc65759a1/1",
-      "date": "02/24/2027",
-      "deadline": null,
-      "location": "Bangkok, Thailand",
-      "country": "Bangkok, Thailand",
-      "source": "World Taekwondo (SimplyCompete)"
-    },
-    {
       "name": "(Poomsae) 2027 Canada Open",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f621-18c8-7591-85d2-02ffc65759a1/1",
       "date": "03/05/2027",
@@ -156,12 +147,30 @@
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
+      "name": "(Youth) 54th Dutch Open Taekwondo Championships 2027 - E2",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1feb6-a559-e1e0-aacd-02ffdf5500ad/1",
+      "date": "03/13/2027",
+      "deadline": null,
+      "location": "Eindhoven, Netherlands",
+      "country": "Netherlands",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
       "name": "Dutch Open 2027",
       "url": "https://worldtkd.simplycompete.com/eventDetails/11f1f7af-dea1-f78c-85d2-02ffc65759a1/1",
       "date": "03/13/2027",
       "deadline": null,
       "location": "Eindhoven, Netherlands",
       "country": "Eindhoven, Netherlands",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Seniors) 54th Dutch Open Taekwondo Championships 2027",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1feb6-16f7-8893-aacd-02ffdf5500ad/1",
+      "date": "03/14/2027",
+      "deadline": null,
+      "location": "Eindhoven, Netherlands",
+      "country": "Netherlands",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
