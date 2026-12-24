@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:51:40.994766+00:00",
-  "count": 115,
+  "updated_at": "2026-12-24T22:14:20.659910+00:00",
+  "count": 116,
   "events": [
     {
       "name": "(Onsite) IR Seminar_(142nd Kyorugi, Moscow, Russia) Invitation Based",
@@ -90,6 +90,15 @@
       "deadline": null,
       "location": "Pune, India",
       "country": "India",
+      "source": "World Taekwondo (SimplyCompete)"
+    },
+    {
+      "name": "(Onsite) IR Refresher_66th Poomsae (Vienna, Austria)",
+      "url": "https://worldtkd.simplycompete.com/eventDetails/11f1ffaa-bb6e-cd4e-aacd-02ffdf5500ad/1",
+      "date": "02/15/2027",
+      "deadline": null,
+      "location": "Vienna, Austria",
+      "country": "Austria",
       "source": "World Taekwondo (SimplyCompete)"
     },
     {
