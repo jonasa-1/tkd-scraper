@@ -1,5 +1,105 @@
 {
-  "updated_at": "2026-12-23T22:18:53.132845+00:00",
-  "count": 0,
-  "events": []
+  "updated_at": "2026-12-24T12:51:43.405485+00:00",
+  "count": 11,
+  "events": [
+    {
+      "name": "WHISTON 121",
+      "url": "https://www.ma-regonline.com/tournaments/1466/WHISTON-121",
+      "date": "2027-01-24",
+      "deadline": "2027-01-15",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "WLM OPEN CHAMPIONSHIPS 2027",
+      "url": "https://www.ma-regonline.com/tournaments/1626/WLM-OPEN-CHAMPIONSHIPS-2027",
+      "date": "2027-02-13",
+      "deadline": "2027-02-05",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "THE 5th LMC CHAMPIONSHIPS",
+      "url": "https://www.ma-regonline.com/tournaments/1623/THE-5th-LMC-CHAMPIONSHIPS",
+      "date": "2027-02-21",
+      "deadline": "2027-02-12",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "WHISTON SPRING 1-2-1",
+      "url": "https://www.ma-regonline.com/tournaments/1617/WHISTON-SPRING-1-2-1",
+      "date": "2027-05-02",
+      "deadline": "2027-04-23",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "3rd ULTIMATE NORTH EAST CHAMPIONSHIPS",
+      "url": "https://www.ma-regonline.com/tournaments/1420/3rd-ULTIMATE-NORTH-EAST-CHAMPIONSHIPS",
+      "date": "2027-05-09",
+      "deadline": "2027-04-30",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "APEX CHAMPIONSHIPS 2027",
+      "url": "https://www.ma-regonline.com/tournaments/1625/APEX-CHAMPIONSHIPS-2027",
+      "date": "2027-06-06",
+      "deadline": "2027-05-22",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "KIXSTAR OPEN 2027",
+      "url": "https://www.ma-regonline.com/tournaments/1587/KIXSTAR-OPEN-2027",
+      "date": "2027-06-20",
+      "deadline": "2027-06-07",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "WHISTON TKD OPEN NATIONALS PREP EVENT",
+      "url": "https://www.ma-regonline.com/tournaments/1533/WHISTON-TKD-OPEN-NATIONALS-PREP-EVENT",
+      "date": "2027-09-05",
+      "deadline": "2027-08-20",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "ULTIMATE 1-2-1 MATCH / POOMSAE DAY",
+      "url": "https://www.ma-regonline.com/tournaments/1410/ULTIMATE-1-2-1-MATCH---POOMSAE-DAY",
+      "date": "2027-09-12",
+      "deadline": "2027-09-03",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "APEX 1-2-1",
+      "url": "https://www.ma-regonline.com/tournaments/1619/APEX-1-2-1",
+      "date": "2027-09-26",
+      "deadline": "2027-09-12",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    },
+    {
+      "name": "THE ULTIMATE WINTER CHAMPIONSHIPS 2027",
+      "url": "https://www.ma-regonline.com/tournaments/1565/THE-ULTIMATE-WINTER-CHAMPIONSHIPS-2027",
+      "date": "2027-11-14",
+      "deadline": "2027-11-05",
+      "location": "",
+      "country": "",
+      "source": "MA-RegOnline"
+    }
+  ]
 }
